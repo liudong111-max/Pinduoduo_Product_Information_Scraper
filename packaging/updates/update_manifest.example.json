@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "version": "0.2.1",
+  "files": [
+    {
+      "path": "拼多多竞品资料采集助手.exe",
+      "size": 123456,
+      "sha256": "replace-with-real-sha256",
+      "url": "https://example.com/releases/0.2.1/拼多多竞品资料采集助手.exe"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/
+
+# Runtime/user data
+browser_profile/
+browser_profile_test/
+data/
+logs/
+tmp_*/
+tmp_*.py
+采集结果/
+
+# Build outputs
+build/
+dist/
+release/
+*.spec.bak
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

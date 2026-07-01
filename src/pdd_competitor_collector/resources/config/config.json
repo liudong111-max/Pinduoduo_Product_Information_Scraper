@@ -1,0 +1,19 @@
+{
+  "excel_template_path": "./templates/竞品分析模板.xlsx",
+  "output_dir": "",
+  "browser_mode": "real_chrome_cdp",
+  "browser_user_data_dir": "./browser_profile",
+  "chrome_debug_port": 9222,
+  "chrome_user_data_dir": "",
+  "chrome_exe_path": "",
+  "login_url": "https://mobile.yangkeduo.com/login.html?from=https%3A%2F%2Fmobile.yangkeduo.com%2Fpersonal.html%3Frefer_page_name%3Dindex%26refer_page_id%3D10002_1782782912309_edfljdpufr%26refer_page_sn%3D10002&refer_page_name=personal&refer_page_id=10001_1782783114654_zsn2ge1def&refer_page_sn=10001",
+  "auto_restart_chrome_for_cdp": true,
+  "request_delay_min": 5,
+  "request_delay_max": 15,
+  "max_concurrent_tasks": 4,
+  "rank_top_count": 4,
+  "image_quality": 90,
+  "max_retry": 2,
+  "update_manifest_url": "",
+  "auto_check_updates": false
+}
