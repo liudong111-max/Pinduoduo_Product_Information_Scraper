@@ -1,7 +1,7 @@
-#define MyAppName "拼多多竞品资料采集助手"
+#define MyAppName "PDD Competitor Collector"
 #define MyAppVersion "0.2.0"
-#define MyAppPublisher "Pdd Competitor Collector"
-#define MyAppExeName "拼多多竞品资料采集助手.exe"
+#define MyAppPublisher "PDD Competitor Collector"
+#define MyAppExeName "PddCollector.exe"
 
 [Setup]
 AppId={{F4B737B2-BC90-4E15-916B-9B1734E6825D}
@@ -12,24 +12,21 @@ DefaultDirName={autopf}\{#MyAppName}
 DefaultGroupName={#MyAppName}
 DisableProgramGroupPage=yes
 OutputDir=..\..\release
-OutputBaseFilename=拼多多竞品资料采集助手_Setup_{#MyAppVersion}
+OutputBaseFilename=PddCollector_Setup_{#MyAppVersion}
 Compression=lzma
 SolidCompression=yes
 WizardStyle=modern
 ArchitecturesInstallIn64BitMode=x64
 
-[Languages]
-Name: "chinesesimp"; MessagesFile: "compiler:Languages\ChineseSimplified.isl"
-
 [Tasks]
-Name: "desktopicon"; Description: "创建桌面快捷方式"; GroupDescription: "附加图标："; Flags: unchecked
+Name: "desktopicon"; Description: "Create a desktop shortcut"; GroupDescription: "Additional icons:"; Flags: unchecked
 
 [Files]
-Source: "..\..\dist\拼多多竞品资料采集助手\*"; DestDir: "{app}"; Flags: ignoreversion recursesubdirs createallsubdirs
+Source: "..\..\release\installer_payload\*"; DestDir: "{app}"; Flags: ignoreversion recursesubdirs createallsubdirs
 
 [Icons]
 Name: "{group}\{#MyAppName}"; Filename: "{app}\{#MyAppExeName}"
 Name: "{autodesktop}\{#MyAppName}"; Filename: "{app}\{#MyAppExeName}"; Tasks: desktopicon
 
 [Run]
-Filename: "{app}\{#MyAppExeName}"; Description: "启动 {#MyAppName}"; Flags: nowait postinstall skipifsilent
+Filename: "{app}\{#MyAppExeName}"; Description: "Launch {#MyAppName}"; Flags: nowait postinstall skipifsilent

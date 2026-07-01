@@ -2,7 +2,7 @@
 
 from pathlib import Path
 
-project_root = Path(SPECPATH).parents[2]
+project_root = Path(SPECPATH).parents[1]
 src_root = project_root / "src"
 package_root = src_root / "pdd_competitor_collector"
 
